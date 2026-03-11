@@ -1,0 +1,11 @@
+<!ELEMENT student (name, age, gpa, grade, subjects)>
+<!ATTLIST student id CDATA #REQUIRED active CDATA #REQUIRED>
+<!ELEMENT name (#PCDATA)>
+<!ELEMENT age (#PCDATA)>
+<!ELEMENT gpa (#PCDATA)>
+<!ELEMENT grade (#PCDATA)>
+<!ELEMENT subjects (subject+)>
+<!ELEMENT subject (title, credits)>
+<!ATTLIST subject code CDATA #REQUIRED>
+<!ELEMENT title (#PCDATA)>
+<!ELEMENT credits (#PCDATA)>

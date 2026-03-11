@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<student>
+    <id>1</id>
+    <name>John</name>
+    <age>20</age>
+    <gpa>3.8</gpa>
+    <active>true</active>
+    <grade>A</grade>
+
+    <subjects>
+        <subject><name>Math</name><score>90</score></subject>
+        <subject><name>Physics</name><score>85</score></subject>
+        <subject><name>Chemistry</name><score>88</score></subject>
+        <subject><name>Biology</name><score>92</score></subject>
+        <subject><name>English</name><score>87</score></subject>
+        <subject><name>History</name><score>80</score></subject>
+        <subject><name>Geography</name><score>84</score></subject>
+        <subject><name>Programming</name><score>95</score></subject>
+        <subject><name>Databases</name><score>89</score></subject>
+        <subject><name>AI</name><score>93</score></subject>
+    </subjects>
+</student>
+
